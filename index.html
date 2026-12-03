@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="sq">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pawfect Pet Shop | Ballina</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <a href="index.html" class="logo">PAWFECT PET SHOP</a>
+        <ul class="nav-links">
+          <li><a href="index.html" class="active">Ballina</a></li>
+          <li><a href="produktet.html">Produktet</a></li>
+          <li><a href="rreth-nesh.html">Rreth Nesh</a></li>
+          <li><a href="login.html">Login</a></li>
+          <li><a href="register.html">Register</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <!-- SLIDER INTERAKTIV -->
+      <section class="slider-container">
+        <div
+          class="slide active"
+          style="--bg: url(&quot;images/hero-pets.jpg&quot;)"
+        >
+          <h1>"Every purr and wag makes a house feel like home."</h1>
+          <p>
+            Ushqime cilësore, lodra dhe kujdes i përditshëm për mace dhe qen.
+          </p>
+          <br />
+          <a href="produktet.html" class="btn">Shiko Produktet</a>
+        </div>
+        <div
+          class="slide"
+          style="
+            --bg: url(&quot;https://images.unsplash.com/photo-1587300003388-59208cc962cb?auto=format&fit=crop&w=1200&q=80&quot;);
+          "
+        >
+          <h1>Nutricion i Balancuar & i Shëndetshëm</h1>
+          <p>Zgjidhni dietën më të mirë për energji dhe shëndet të plotë.</p>
+          <br />
+          <a href="register.html" class="btn">Krijo Llogari</a>
+        </div>
+        <div
+          class="slide"
+          style="
+            --bg: url(&quot;https://images.unsplash.com/photo-1450778869180-41d0601e046e?auto=format&fit=crop&w=1200&q=80&quot;);
+          "
+        >
+          <h1>Aksesorë & Kujdes i Dedikuar</h1>
+          <p>
+            Krevate, qafore, produkte higjiene dhe zbritje speciale për anëtarë.
+          </p>
+          <br />
+          <a href="rreth-nesh.html" class="btn">Mëso Më Shumë</a>
+        </div>
+        <button class="slider-btn prev" onclick="changeSlide(-1)">
+          &#10094;
+        </button>
+        <button class="slider-btn next" onclick="changeSlide(1)">
+          &#10095;
+        </button>
+      </section>
+
+      <!-- SHERBIMET -->
+      <section>
+        <h2>Pse na zgjedhin pronarët e kafshëve?</h2>
+        <div class="cards-container">
+          <article class="card">
+            <h3>Marka të Certifikuara</h3>
+            <p>
+              Punojmë vetëm me ushqime dhe suplemente të testuara për sigurinë e
+              kafshëve.
+            </p>
+          </article>
+          <article class="card">
+            <h3>Këshilla Sipas Moshës</h3>
+            <p>
+              Ju ndihmojmë të zgjidhni produktin e duhur për këlyshë, të rritur
+              ose seniorë.
+            </p>
+          </article>
+          <article class="card">
+            <h3>Dërgesë e Shpejtë</h3>
+            <p>
+              Porositë arrijnë shpejt dhe të paketuara me kujdes deri te dera
+              juaj.
+            </p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 Pawfect Pet Shop. Të gjitha të drejtat e rezervuara.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
