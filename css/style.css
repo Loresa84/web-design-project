@@ -39,7 +39,14 @@ nav {
   flex-wrap: wrap;
   gap: 15px;
 }
-
+.hero-img {
+  width: 1000px;
+  height: 600px;
+  object-fit: cover;
+  border-radius: 14px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+  flex-shrink: 0;
+}
 .logo {
   font-size: 1.4rem;
   font-weight: 700;
@@ -84,7 +91,6 @@ h3 {
   margin-bottom: 12px;
 }
 
-/* Butonat */
 .btn {
   display: inline-block;
   background-color: var(--pastel-orange);
@@ -163,7 +169,6 @@ h3 {
   right: 15px;
 }
 
-/* Kartat me Flexbox */
 .cards-container {
   display: flex;
   gap: 22px;
@@ -192,7 +197,6 @@ h3 {
   color: var(--text-muted);
 }
 
-/* Rreth Nesh + Aside */
 .about-layout {
   display: flex;
   gap: 25px;
@@ -302,4 +306,48 @@ footer {
     flex-wrap: wrap;
     gap: 10px;
   }
+}
+.products-page {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.products-header {
+  margin-bottom: 28px;
+}
+
+.products-header p {
+  margin-top: 8px;
+}
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+}
+
+.product-card {
+  background-color: #ffffff;
+  border: 1px solid #e3ece2;
+  border-top: 3px solid #7fa67b;
+  border-radius: 14px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 14px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.05);
+}
+
+.product-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: auto;
+}
+
+.price {
+  font-weight: 700;
+  font-size: 1.05rem;
 }

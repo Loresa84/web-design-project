@@ -14,7 +14,6 @@ function showSlide(index) {
 
   slides.forEach((slide) => slide.classList.remove("active"));
 
-  // Aktivizojmë slajdin aktual
   slides[slideIndex].classList.add("active");
 }
 
