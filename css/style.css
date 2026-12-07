@@ -1,5 +1,8 @@
+body {
+  background-color: #faf7f2;
+  color: #2f332e;
+}
 :root {
-  --cream-bg: #faf7f2;
   --card-bg: #ffffff;
   --soft-green: #a8c69f;
   --soft-green-dark: #6e8f67;
@@ -7,7 +10,7 @@
   --pastel-orange-hover: #eca172;
   --text-dark: #2f3a32;
   --text-muted: #5e6b62;
-  --border-soft: #e6dfd3;
+  --border-soft: #f6b88e;
 }
 
 * {
@@ -22,7 +25,6 @@ body {
   color: var(--text-dark);
   line-height: 1.6;
 }
-
 header {
   background-color: var(--card-bg);
   border-bottom: 2px solid var(--soft-green);
@@ -41,7 +43,7 @@ nav {
 }
 .hero-img {
   width: 1000px;
-  height: 600px;
+  height: 700px;
   object-fit: cover;
   border-radius: 14px;
   box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
@@ -114,9 +116,9 @@ h3 {
 .slider-container {
   position: relative;
   overflow: hidden;
-  border-radius: 16px;
-  margin-bottom: 40px;
-  min-height: 360px;
+  border-radius: 12px;
+  margin-bottom: 30px;
+  min-height: 260px;
   border: 1px solid var(--border-soft);
 }
 
